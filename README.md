@@ -86,7 +86,9 @@ pm2 monit                           # CPU / memory
 tail -n 5 logs/runs.jsonl           # one line per daily job: status, exit code, timestamps
 ```
 
-PM2 log files: `logs/scheduler.out-10.log`, `logs/scheduler.err-10.log` (on the VPS). Live logs stay on the VPS. A sample run is committed at `samples/run-logs/`.
+PM2 log files: `logs/scheduler.out-10.log`, `logs/scheduler.err-10.log` (on the VPS). Live logs stay on the VPS. Sample logs committed at `samples/run-logs/`:
+- `sync-first-full-run.log`: first full sync, 399 added, 0 failed.
+- `docker-run-incremental.log`: `docker run` re-run, 399 skipped, exit 0.
 
 ## Assistant screenshot
 

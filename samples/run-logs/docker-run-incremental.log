@@ -1,0 +1,7 @@
+{"ts": "2026-12-16T08:47:58+00:00", "level": "INFO", "logger": "main", "msg": "run started", "started": "2026-12-16T08:47:58+00:00"}
+{"ts": "2026-12-16T08:48:00+00:00", "level": "INFO", "logger": "src.scraper.zendesk_client", "msg": "zendesk page fetched", "next": true}
+{"ts": "2026-12-16T08:48:01+00:00", "level": "INFO", "logger": "src.scraper.zendesk_client", "msg": "zendesk page fetched", "next": true}
+{"ts": "2026-12-16T08:48:02+00:00", "level": "INFO", "logger": "src.scraper.zendesk_client", "msg": "zendesk page fetched", "next": true}
+{"ts": "2026-12-16T08:48:04+00:00", "level": "INFO", "logger": "src.scraper.zendesk_client", "msg": "zendesk page fetched", "next": false}
+{"ts": "2026-12-16T08:48:04+00:00", "level": "INFO", "logger": "src.scraper.scrape_articles", "msg": "scrape complete", "total": 399}
+{"ts": "2026-12-16T08:48:04+00:00", "level": "INFO", "logger": "main", "msg": "run finished", "total": 399, "added": 0, "updated": 0, "skipped": 399, "failed": 0, "removed": 0, "failures": [], "store": "fileSearchStores/supportkb-rjcgjqna0cr6", "store_stats": {"active_documents": 399, "pending_documents": null, "failed_documents": null, "size_bytes": 2287484}, "duration_s": 6.1}
