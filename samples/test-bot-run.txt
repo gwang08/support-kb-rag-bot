@@ -1,0 +1,22 @@
+$ python test_bot.py
+QUESTION: How do I add a YouTube video?
+STORE: fileSearchStores/supportkb-rjcgjqna0cr6
+ANSWER:
+To add a YouTube video to OptiSigns, follow these steps:
+
+* Go to **Files/Assets** in the OptiSigns portal, select **Apps**, search for **YouTube**, and choose the YouTube app.
+* Enter a name for the asset and paste your YouTube video link (regular, share, or Shorts link) into the **URL** field.
+* Adjust optional display settings (like captions or muting) or playback options (like start/end times) if desired.
+* Click **Save** to store the app in your **Files/Assets**.
+* To display it, go to your **Screens** tab, edit your target screen, select your newly created YouTube asset, and save.
+
+Article URL: https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns
+SOURCES:
+- How to Use YouTube with OptiSigns | https://support.optisigns.com/hc/en-us/articles/360051014713-How-to-Use-YouTube-with-OptiSigns
+CHECKS:
+[PASS] answer is non-empty
+[PASS] at most 5 bullet points
+[PASS] 1-3 'Article URL:' lines
+[PASS] cited URLs are support.optisigns.com articles
+[PASS] cited URLs were retrieved from the store
+[exit=0]

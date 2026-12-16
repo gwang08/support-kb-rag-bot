@@ -92,7 +92,7 @@ PM2 log files: `logs/scheduler.out-10.log`, `logs/scheduler.err-10.log` (on the 
 
 ## Assistant screenshot
 
-Test prompt "How do I add a YouTube video?" answered by the API with a verified `Article URL:` citation. Run `python test_bot.py` (checks: non-empty, at most 5 bullets, 1-3 cited URLs, all cited URLs retrieved from the store). Output: `samples/test-bot-output.txt`. Screenshot of that run: `samples/screenshot-api-test.png`. Earlier render of the same answer: `samples/screenshot-assistant.png`.
+Test prompt "How do I add a YouTube video?" answered by the API with a verified `Article URL:` citation. Run `python test_bot.py` (checks: non-empty, at most 5 bullets, 1-3 cited URLs, all cited URLs retrieved from the store). Output: `samples/test-bot-run.txt`. Screenshot (command + output): `samples/screenshot-api-test.png`. Earlier render of the same answer: `samples/screenshot-assistant.png`.
 
 Limitation: the AI Studio web UI available to the test account has no File Search control (checked: Run settings, Outils, the + menu, Advanced settings). The store cannot be attached to an AI Studio prompt from the UI, so the AI Studio step could not be run. The same store and the same system prompt are exercised through the API instead.
 
