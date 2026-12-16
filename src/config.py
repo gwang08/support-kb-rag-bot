@@ -31,9 +31,10 @@ class Settings:
 def load_settings(require_api_key: bool = True) -> Settings:
     """Read settings. Env vars win over .env values (Docker passes --env-file)."""
     load_dotenv(PROJECT_ROOT / ".env", override=False)
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    # The assignment's example uses API_KEY; accept it as an alias of GEMINI_API_KEY.
+    api_key = (os.environ.get("GEMINI_API_KEY") or os.environ.get("API_KEY") or "").strip()
     if require_api_key and not api_key:
-        raise RuntimeError("GEMINI_API_KEY is not set (use .env or --env-file)")
+        raise RuntimeError("GEMINI_API_KEY (or API_KEY) is not set (use .env or --env-file)")
     data_dir = Path(os.environ.get("DATA_DIR", "data"))
     if not data_dir.is_absolute():
         data_dir = PROJECT_ROOT / data_dir

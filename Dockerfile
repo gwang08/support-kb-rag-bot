@@ -16,5 +16,7 @@ COPY src ./src
 RUN useradd --create-home appuser && mkdir -p /app/data && chown -R appuser /app/data
 USER appuser
 
-# CMD (not ENTRYPOINT) so `docker run image main.py` and plain `docker run image` both work.
-CMD ["python", "main.py"]
+# ENTRYPOINT is python, CMD is the script: `docker run image`, `docker run image main.py`
+# and `docker run image main.py` with -e API_KEY=... all run the job once.
+ENTRYPOINT ["python"]
+CMD ["main.py"]
