@@ -92,4 +92,6 @@ PM2 log files: `logs/scheduler.out-10.log`, `logs/scheduler.err-10.log` (on the 
 
 Test prompt "How do I add a YouTube video?" answered by the API with a verified `Article URL:` citation. Image: `samples/screenshot-assistant.png`. It is a render of the API output, not an AI Studio capture.
 
+Limitation: the AI Studio web UI available to the test account has no File Search control (checked: Run settings, Outils, the + menu, Advanced settings). The store cannot be attached to an AI Studio prompt from the UI, so the AI Studio step could not be run. The same store and the same system prompt are exercised through the API instead.
+
 Citation guard: the model can invent URLs (observed once, `360050965314`, which is not in the corpus). `src/assistant/ask.py` therefore drops model-written `Article URL:` lines and writes only URLs from retrieved chunks' metadata, max 3.
