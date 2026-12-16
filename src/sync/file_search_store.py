@@ -21,6 +21,11 @@ def get_client(api_key: str) -> genai.Client:
     return genai.Client(api_key=api_key)
 
 
+def list_store_names_by_display_name(client: genai.Client, display_name: str) -> list[str]:
+    """All store resource names with this display name (usually one)."""
+    return [s.name for s in client.file_search_stores.list() if s.display_name == display_name]
+
+
 def ensure_store(client: genai.Client, display_name: str, known_name: str | None) -> str:
     """Reuse the store recorded in state, else an existing one with this display name, else create."""
     if known_name:
